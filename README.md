@@ -46,14 +46,25 @@ You don't need admin rights. FSD installs for your Windows user only.
 
 ## Updating
 
-Download the new `FSD-Setup` and run it. It installs the new version next to the current one and keeps your data.
-The two previous versions are kept so you can go back.
+From version 1.0.417, FSD finds new versions itself (see below). You can also download the new `FSD-Setup` and run it. It
+installs the new version next to the current one and keeps your data. The two previous versions are kept so you can go
+back. If you have 1.0.416 or older, install 1.0.417 or newer by hand once; after that, updates show up inside FSD.
 
-To return to the previous version, run this:
+## Automatic updates
 
-```powershell
-& "$env:LOCALAPPDATA\Programs\Flight Sim Dispatch\Setup\FSD-Uninstall.exe" --rollback
-```
+FSD checks this page every 4 hours. By default an **UPDATE** button appears in FSD's header and you choose when to
+install. To have FSD install updates by itself, turn on **Settings → FSD UPDATES → Install FSD updates automatically**.
+It downloads the new version in the background and installs it only when no flight is under way, after a 60-second
+notice you can click to postpone. Your data is always kept.
+
+## Rolling back
+
+If a new version has a problem, go to **Settings → FSD UPDATES → ROLL BACK TO &lt;previous version&gt;**. FSD closes and
+reopens on the previous version, which is kept on your PC. Your flights and settings don't change, and FSD won't install the
+version you left again automatically. A newer fix is offered as usual.
+
+Every version stays on the [Releases page](../../releases). To go back further, download an older `FSD-Setup`, run it and
+choose **Install older version**.
 
 ## Uninstall
 
