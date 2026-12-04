@@ -1,7 +1,7 @@
 # Flight Sim Dispatch — test builds
 
-This page hosts the **Flight Sim Dispatch (FSD)** installer for test pilots. It holds only the installer download.
-There is no source code here.
+This page hosts the **Flight Sim Dispatch (FSD)** installer and pilot manual for test pilots. There is no source code
+here.
 
 ## Download
 
@@ -11,10 +11,16 @@ That one file installs everything.
 `SHA256SUMS.txt` is next to it if you want to check the download:
 
 ```powershell
-Get-FileHash .\FSD-Setup-1.0.413.exe -Algorithm SHA256
+Get-FileHash .\FSD-Setup-1.0.428.exe -Algorithm SHA256
 ```
 
 The hash it prints must match the line in `SHA256SUMS.txt`.
+
+## Pilot manual
+
+**[FSD-Pilot-Manual.pdf](../../releases/latest/download/FSD-Pilot-Manual.pdf)** is on the same Releases page. It covers
+installing FSD, planning and briefing, the flight map, ACARS, flying the flight, Fleet and maintenance, and
+troubleshooting, with screenshots. Start with the two Quick start chapters.
 
 ## Requirements
 
